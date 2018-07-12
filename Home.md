@@ -8,8 +8,8 @@ The following is a demonstration of the Python Class attribute, and Python Class
 
 `
 class Bag:`
-    `def __init__(self):`
 
+    `def __init__(self):`
         `self.data = []`
     `def add(self, x):`
         `self.data.append(x)`
