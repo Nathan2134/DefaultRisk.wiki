@@ -6,9 +6,8 @@ Welcome to the DefaultRisk wiki!
 ## Python Class:
 The following is a demonstration of the Python Class attribute, and Python Class method.
 
-
     class Dog:
         def __init__(self, name):
-            self.name = name
+            self.name = name    # Class attribute, can be retrieved by Dog.name
         def add_trick(self, trick):
-            self.tricks.append(trick)
+            self.tricks.append(trick)  # Class method, can be used as Dog.add_trick(jump)
