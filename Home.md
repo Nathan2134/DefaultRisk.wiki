@@ -4,6 +4,7 @@ Welcome to the DefaultRisk wiki!
 # Exploratory Data Analysis
 
 ## Python Class:
+Not sure how familiar you guys are with Python Class.
 The following is a demonstration of the Python Class attribute, and Python Class method.
 
     class Dog:
