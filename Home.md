@@ -17,4 +17,5 @@ The following is a demonstration of the Python Class attribute, and Python Class
 For the initial model, I use the Gradient Boosting Machine algorithm from H2O.ai. 
 
 ## Gradient Boosting Machine
-A really useful, decision tree based algorithm. 
+A really useful, decision tree based machine learning algorithm. It builds multiple decision trees
+and try to minimize the residual from existing trees when building new ones.
